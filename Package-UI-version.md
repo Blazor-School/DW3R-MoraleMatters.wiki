@@ -1,0 +1,1 @@
+Run pack.bat, then upload the files in /bin/velopack as a GitHub Release. The tag should **_look_** like `ui-v1.0.0`
